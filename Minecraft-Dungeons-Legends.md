@@ -2,9 +2,9 @@
 
 [Go back to **Home**](Home)
 
-## Requirements:
+## Requirements
 - Minecraft Dungeons / Legends **owned on Steam**
 - Steam
 
-## Setup:
+## Setup
 Doesn't require any setup outside toggling "Show" in Settings
