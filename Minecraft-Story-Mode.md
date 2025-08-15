@@ -2,12 +2,12 @@
 
 [Go back to **Home**](Home)
 
-## Requirements:
+## Requirements
 - Minecraft: Story Mode Season 1 / 2 **bought on one of those platforms:**
     - Steam
     - GOG (installed using Lutris)
 
-## Setup:
+## Setup
 - Doesn't require any setup outside toggling "Show" in Settings.
 - (When using GOG version) Executable should just be a game id from lutris
 
