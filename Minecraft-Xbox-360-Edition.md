@@ -1,7 +1,8 @@
-# Minecraft: Xbox 360 Edition:
+# Minecraft: Xbox 360 Edition
 
-## Requirements:
+[Go back to **Home**](Home)
 
+## Requirements
 - Xenia:
     - I had problems with Linux version, so the launcher expects the Windows version.
 - Steam
@@ -10,8 +11,7 @@
 - Proton Experimental
     - Installed in the default location: `/home/{user}/.steam/steam/steamapps/common/Proton - Experimental/`
 
-## Setup:
-
+## Setup
 - Xenia Executable
     - Example: `/home/{user}/x360/xenia_canary.exe`
 - Minecraft: Xbox 360 Edition
