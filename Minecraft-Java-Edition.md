@@ -1,8 +1,10 @@
 # Minecraft: Java Edition
 
+[Go back to **Home**](Home)
+
 ## Requirements
 - MultiMC Launcher / Prism Launcher / Fjord Launcher / any other fork of MultiMC
-  - Both Native & Flatpak versions are supported
+  - Native & Flatpak versions are supported
 - A Minecraft Account (obviously)
 
 ## Setup
