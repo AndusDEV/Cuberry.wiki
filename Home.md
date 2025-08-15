@@ -5,11 +5,11 @@ In **Settings**, you will find a section for each game. Each game has its own re
 
 ### Games
 - Minecraft:
-  - [Java Edition](Minecraft:-Java-Edition)
-  - [Bedrock Edition](Minecraft:-Bedrock-Edition)
+  - [Java Edition](Minecraft-Java-Edition)
+  - [Bedrock Edition](Minecraft-Bedrock-Edition)
   - [Dungeons / Legends](Minecraft-Dungeons-Legends)
-  - [Story Mode Season 1 / 2](Minecraft:-Story-Mode)
-  - [Xbox 360 Edition](Minecraft:-Xbox-360-Edition)
+  - [Story Mode Season 1 / 2](Minecraft-Story-Mode)
+  - [Xbox 360 Edition](Minecraft-Xbox-360-Edition)
   - [Classic](Minecraft-Classic)
 - [Terraria](Terraria)
 - [Vintage Story](Vintage-Story)
