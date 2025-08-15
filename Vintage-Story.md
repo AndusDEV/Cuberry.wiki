@@ -1,4 +1,4 @@
-# Vintage Story:
+# Vintage Story
 
 [Go back to **Home**](Home)
 
