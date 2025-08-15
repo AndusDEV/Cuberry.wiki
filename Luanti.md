@@ -1,4 +1,4 @@
-# Luanti:
+# Luanti
 
 [Go back to **Home**](Home)
 
