@@ -45,8 +45,8 @@
     - Add the second account:
         - Microsoft if you're planning playing on multiplayer servers
         - Otherwise offline account will be enough
-7. Run the game with MCMEL:
-    - Launch **MCMEL** and select your **first** splitscreen instance.
+7. Run the game with Cuberry:
+    - Launch **Cuberry** and select your **first** splitscreen instance.
     - Make sure **splitscreen mode is enabled** and you **picked a different account** for the **second instance**.
 8. Set up controllers and play:
     - In **Midnight Controls** settings, assign each game window to a different controller.
